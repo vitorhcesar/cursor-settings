@@ -1,0 +1,151 @@
+{
+  // Abrir sempre o json do Settings
+  "workbench.settings.editor": "json",
+  // TailwindCSS
+  "tailwindCSS.includeLanguages": {
+    "html": "html",
+    "javascript": "javascript",
+    "typescript": "typescript",
+    "css": "css"
+  },
+
+  // Mudando a fonte
+  "editor.fontSize": 15,
+  "editor.fontWeight": 400,
+  "editor.fontFamily": "Geist Mono",
+  "debug.console.fontFamily": "Geist Mono",
+  "editor.codeLensFontFamily": "Geist Mono",
+  "notebook.output.fontFamily": "Geist Mono",
+  "markdown.preview.fontFamily": "Geist Mono",
+  "editor.inlayHints.fontFamily": "Geist Mono",
+  "window.zoomLevel": 1,
+
+  // Vim
+  "vscode-neovim.neovimExecutablePaths.linux": "/opt/nvim-linux64/bin/nvim",
+  "vscode-neovim.neovimClean": true,
+  "vscode-neovim.useWSL": true,
+
+  // Editor
+  "[python]": {
+    "editor.tabSize": 4
+  },
+  "[mojo]": {
+    "editor.tabSize": 4
+  },
+  "[javascript]": {
+    "editor.tabSize": 2,
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "[typescriptreact]": {
+    "editor.tabSize": 2
+  },
+  "[typescript]": {
+    "editor.tabSize": 2
+  },
+  "[c]": {
+    "editor.tabSize": 4
+  },
+  "[cpp]": {
+    "editor.tabSize": 4
+  },
+  "[csharp]": {
+    "editor.tabSize": 4
+  },
+  "editor.bracketPairColorization.enabled": true,
+  "editor.mouseWheelZoom": true,
+  "editor.smoothScrolling": true,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "always",
+    "source.organizeImports": "always"
+  },
+  "editor.quickSuggestions": {
+    "other": "on",
+    "comments": "off",
+    "strings": true
+  },
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.wordWrapColumn": 70,
+  "editor.wordWrap": "on",
+  "editor.fontLigatures": true,
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false,
+
+  // Misc
+  "explorer.compactFolders": false,
+  "breadcrumbs.filePath": "off",
+  "git.autofetch": true,
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "icon": "terminal-powershell"
+    },
+    "Command Prompt": {
+      "path": [
+        "${env:windir}\\Sysnative\\cmd.exe",
+        "${env:windir}\\System32\\cmd.exe"
+      ],
+      "args": [],
+      "icon": "terminal-cmd"
+    },
+    "Git Bash": {
+      "source": "Git Bash"
+    }
+  },
+  "html.format.wrapAttributes": "force",
+  "html.format.wrapLineLength": 70,
+  "tabnine.experimentalAutoImports": true,
+  "files.associations": {
+    "*.js": "javascript"
+  },
+  "terminal.integrated.defaultProfile.windows": "Windows PowerShell",
+  "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
+  "liveServer.settings.donotVerifyTags": true,
+  "symbols.hidesExplorerArrows": false,
+  "git.confirmSync": false,
+  "redhat.telemetry.enabled": true,
+  "editor.accessibilitySupport": "off",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "editor.cursorWidth": 2,
+  "jupyter.interactiveWindow.textEditor.executeSelection": true,
+  "debug.onTaskErrors": "abort",
+  "editor.unicodeHighlight.invisibleCharacters": false,
+  "terminal.integrated.fontSize": 15,
+  "editor.quickSuggestionsDelay": 0,
+  "editor.suggest.insertMode": "replace",
+  "editor.screenReaderAnnounceInlineSuggestion": false,
+  "extensions.experimental.affinity": {
+    "asvetliakov.vscode-neovim": 1
+  },
+
+  // VSCode Performance
+  "terminal.integrated.gpuAcceleration": "on",
+  "search.searchOnType": true,
+  "editor.codeLens": false,
+  "editor.inlineSuggest.suppressSuggestions": true,
+  "prisma.showPrismaDataPlatformNotification": false,
+  "interactiveWindow.executeWithShiftEnter": true,
+  "terminal.integrated.enableMultiLinePasteWarning": "never",
+  "remote.autoForwardPortsSource": "hybrid",
+  "security.allowedUNCHosts": ["wsl.localhost"],
+  "workbench.startupEditor": "none",
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "workbench.activityBar.location": "bottom",
+  "workbench.sideBar.location": "right",
+  "[php]": {
+    "editor.defaultFormatter": "bmewburn.vscode-intelephense-client"
+  },
+  "cursor.cmdk.useThemedDiffBackground": true,
+  "workbench.iconTheme": "symbols",
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java"
+  },
+  "gitlens.launchpad.indicator.enabled": false,
+  "breadcrumbs.enabled": false,
+  "editor.cursorBlinking": "solid",
+  "cursor.cpp.disabledLanguages": ["markdown", "plaintext", "go"]
+}
