@@ -152,8 +152,4 @@
   "editor.cursorBlinking": "solid",
   "cursor.cpp.disabledLanguages": ["plaintext", "go", "svelte"],
   "svelte.enable-ts-plugin": true,
-  "remote.SSH.remotePlatform": {
-    "root@109.199.107.223": "linux",
-    "claudio-vps": "linux"
-  }
 }
