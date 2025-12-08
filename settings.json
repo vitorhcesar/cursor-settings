@@ -1,16 +1,17 @@
 {
   // Abrir sempre o json do Settings
   "workbench.settings.editor": "json",
-  // TailwindCSS
-  "tailwindCSS.includeLanguages": {
-    "html": "html",
-    "javascript": "javascript",
-    "typescript": "typescript",
-    "css": "css"
+
+  // Excluir arquivos do CTRL + P
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/bower_components": true,
+    "**/*.code-search": true,
+    "**/.next": true
   },
 
   // Mudando a fonte
-  "editor.fontSize": 15,
+  "editor.fontSize": 14,
   "editor.fontWeight": 400,
   "editor.fontFamily": "Geist Mono",
   "debug.console.fontFamily": "Geist Mono",
@@ -18,14 +19,22 @@
   "notebook.output.fontFamily": "Geist Mono",
   "markdown.preview.fontFamily": "Geist Mono",
   "editor.inlayHints.fontFamily": "Geist Mono",
+
+  // Editor e Window
+  "editor.lineNumbers": "relative",
   "window.zoomLevel": 1,
 
   // Vim
-  "vscode-neovim.neovimExecutablePaths.linux": "/opt/nvim-linux64/bin/nvim",
+  "vscode-neovim.neovimExecutablePaths.linux": "/opt/nvim-linux-x86_64/bin/nvim",
   "vscode-neovim.neovimClean": true,
   "vscode-neovim.useWSL": true,
 
   // Editor
+  "[mdx]": {
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "never"
+    }
+  },
   "[python]": {
     "editor.tabSize": 4
   },
@@ -51,6 +60,7 @@
   "[csharp]": {
     "editor.tabSize": 4
   },
+  "editor.minimap.enabled": true,
   "editor.bracketPairColorization.enabled": true,
   "editor.mouseWheelZoom": true,
   "editor.smoothScrolling": true,
@@ -72,6 +82,15 @@
   "editor.tabSize": 2,
   "editor.insertSpaces": true,
   "editor.detectIndentation": false,
+  "editor.tabCompletion": "off",
+
+  // TailwindCSS
+  "tailwindCSS.includeLanguages": {
+    "html": "html",
+    "javascript": "javascript",
+    "typescript": "typescript",
+    "css": "css"
+  },
 
   // Misc
   "explorer.compactFolders": false,
@@ -96,56 +115,45 @@
   },
   "html.format.wrapAttributes": "force",
   "html.format.wrapLineLength": 70,
-  "tabnine.experimentalAutoImports": true,
   "files.associations": {
     "*.js": "javascript"
   },
   "terminal.integrated.defaultProfile.windows": "Windows PowerShell",
   "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
-  "liveServer.settings.donotVerifyTags": true,
   "symbols.hidesExplorerArrows": false,
   "git.confirmSync": false,
-  "redhat.telemetry.enabled": true,
   "editor.accessibilitySupport": "off",
   "javascript.updateImportsOnFileMove.enabled": "always",
   "editor.cursorWidth": 2,
-  "jupyter.interactiveWindow.textEditor.executeSelection": true,
   "debug.onTaskErrors": "abort",
   "editor.unicodeHighlight.invisibleCharacters": false,
   "terminal.integrated.fontSize": 15,
   "editor.quickSuggestionsDelay": 0,
   "editor.suggest.insertMode": "replace",
   "editor.screenReaderAnnounceInlineSuggestion": false,
-  "extensions.experimental.affinity": {
-    "asvetliakov.vscode-neovim": 1
-  },
 
   // VSCode Performance
   "terminal.integrated.gpuAcceleration": "on",
   "search.searchOnType": true,
   "editor.codeLens": false,
   "editor.inlineSuggest.suppressSuggestions": true,
-  "prisma.showPrismaDataPlatformNotification": false,
   "interactiveWindow.executeWithShiftEnter": true,
   "terminal.integrated.enableMultiLinePasteWarning": "never",
   "remote.autoForwardPortsSource": "hybrid",
-  "security.allowedUNCHosts": ["wsl.localhost"],
   "workbench.startupEditor": "none",
   "[html]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "workbench.activityBar.location": "bottom",
   "workbench.sideBar.location": "right",
-  "[php]": {
-    "editor.defaultFormatter": "bmewburn.vscode-intelephense-client"
-  },
-  "cursor.cmdk.useThemedDiffBackground": true,
-  "workbench.iconTheme": "symbols",
-  "[java]": {
-    "editor.defaultFormatter": "redhat.java"
-  },
+  "workbench.iconTheme": "catppuccin-latte",
   "gitlens.launchpad.indicator.enabled": false,
   "breadcrumbs.enabled": false,
   "editor.cursorBlinking": "solid",
-  "cursor.cpp.disabledLanguages": ["markdown", "plaintext", "go"]
+  "cursor.cpp.disabledLanguages": ["plaintext", "go", "svelte"],
+  "svelte.enable-ts-plugin": true,
+  "remote.SSH.remotePlatform": {
+    "root@109.199.107.223": "linux",
+    "claudio-vps": "linux"
+  }
 }
